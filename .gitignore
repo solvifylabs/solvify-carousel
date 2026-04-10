@@ -20,3 +20,7 @@ Thumbs.db
 # Logs
 *.log
 npm-debug.log*
+pnpm-lock.yaml
+package-lock.json
+
+.playwright-mcp*
